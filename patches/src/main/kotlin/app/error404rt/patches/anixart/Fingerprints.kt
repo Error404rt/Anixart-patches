@@ -9,6 +9,7 @@ private const val EPISODES_FRAGMENT =
 private const val INTERSTITIAL_AD = "Lcom/yandex/mobile/ads/interstitial/InterstitialAd;"
 private const val INTERSTITIAL_LOADER = "Lcom/yandex/mobile/ads/interstitial/InterstitialAdLoader;"
 private const val MAIN_PRESENTER = "Lcom/swiftsoft/anixartd/presentation/main/MainPresenter;"
+private const val DISPLAY_COMPAT = "Lcom/swiftsoft/anixartd/utils/ui/DisplayCompat;"
 
 internal const val KODIK_AD_ACTIVITY =
     "Lcom/swiftsoft/anixartd/ui/activity/kodik/KodikAdActivity;"
@@ -24,6 +25,16 @@ object AdsSuppressedFingerprint : Fingerprint(
     definingClass = MAIN_PRESENTER,
     name = "I11l11lll1",
     returnType = "Z",
+)
+
+/**
+ * DisplayCompat.IIIIllIII1(Activity): rebuilds the fallback ad strip and its
+ * centered "Реклама" label when the normal banner view is unavailable.
+ */
+object BannerPlaceholderFingerprint : Fingerprint(
+    definingClass = DISPLAY_COMPAT,
+    name = "IIIIllIII1",
+    returnType = "V",
 )
 
 /**
