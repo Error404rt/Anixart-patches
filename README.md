@@ -34,10 +34,7 @@
 ## 📱 Совместимость
 
 - **Текущая совместимость:** Anixart 11.3
-- **Приложение:** Anixart
-- **Package:** com.swiftsoft.anixartd
 - **Версия:** 11.3
-- **Тип APK:** APK
 - **Патч:** Remove ads
 
 Для Anixart 10.5 используйте предыдущий релиз [v2.0.0](https://github.com/Error404rt/Anixart-patches/releases/tag/v2.0.0).
