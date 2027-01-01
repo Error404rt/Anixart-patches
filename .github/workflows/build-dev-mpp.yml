@@ -67,7 +67,7 @@ jobs:
             exit 1
           fi
           test -s "${artifacts[0]}"
-          dev_file="dev-mpp-output/Anixart-10.5-Dev-${GITHUB_RUN_NUMBER}.mpp"
+          dev_file="dev-mpp-output/Anixart-11.3-Dev-${GITHUB_RUN_NUMBER}.mpp"
           cp "${artifacts[0]}" "$dev_file"
           sha256sum "$dev_file" | tee dev-mpp-output/SHA256SUMS.txt
           printf 'Built MPP files:\n'
@@ -76,7 +76,7 @@ jobs:
       - name: Upload Dev MPP
         uses: actions/upload-artifact@v4
         with:
-          name: Anixart-10.5-Dev-MPP
+          name: Anixart-11.3-Dev-MPP
           path: dev-mpp-output/
           if-no-files-found: error
           compression-level: 0
