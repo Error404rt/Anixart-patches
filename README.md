@@ -13,7 +13,7 @@
 ## 🩹 Патчи
 
 <!-- PATCHES_START EXPANDED -->
-> **Anixart 11.3**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;1 patch total
+> **[v2.0.1](https://github.com/Error404rt/Anixart-patches/releases/tag/v2.0.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
 <details open>
 <summary>📦 Anixart&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
