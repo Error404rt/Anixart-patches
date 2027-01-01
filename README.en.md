@@ -35,9 +35,7 @@ Patch bundle created by **Error404rt** using Morphe Patches.
 
 - **Current compatibility:** Anixart 11.3
 - **App:** Anixart
-- **Package:** com.swiftsoft.anixartd
 - **Version:** 11.3
-- **APK type:** APK
 - **Patch:** Remove ads
 
 For Anixart 10.5, use the previous [v2.0.0 release](https://github.com/Error404rt/Anixart-patches/releases/tag/v2.0.0).
