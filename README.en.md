@@ -13,7 +13,7 @@ Patch bundle created by **Error404rt** using Morphe Patches.
 ## 🩹 Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **Anixart 11.3** &nbsp;•&nbsp; `dev` &nbsp;•&nbsp; 1 patch total
+> **Anixart 11.3** &nbsp;•&nbsp; `main` &nbsp;•&nbsp; 1 patch total
 <details open>
 <summary>📦 Anixart &nbsp;•&nbsp; 1 patch</summary>
 <br>
